@@ -1,35 +1,34 @@
-# Skyline Runner
+Skyline Runner
 
-低多边形浮空岛跑酷 / 钩索摆荡游戏，基于 **Unity 6 LTS（6000.0.11f1）+ URP + 新 Input System** 构建。
+A low-poly floating-island parkour / grappling-hook swinging game built with Unity 6 LTS (6000.0.11f1) + URP + the new Input System.
 
-## 运行方式（Windows x64）
+How to Run (Windows x64)
 
-1. 从本仓库 Release 下载 `SkylineRunner-Windows-x64.zip`（或直接使用本目录中的构建产物）。
-2. 解压后双击 **`SkylineRunner.exe`** 即可开始游戏，无需安装 Unity。
+1. Download SkylineRunner-Windows-x64.zip from this repository's Releases (or use the build artifacts in this directory directly).
+2. Extract the archive and double-click SkylineRunner.exe to start the game. No Unity installation is required.
 
-## 操作按键
+Controls
 
-| 按键 | 动作 |
-| --- | --- |
-| `W A S D` | 移动（空中也可推动，摆荡时用于转向） |
-| `空格` | 跳跃 / 蹬索上升 / 连跳时每跳按一次 |
-| `Shift` 点按 | 冲刺（三段充能，准心外圈为充能环） |
-| `Shift` 长按 | 滑铲；按住 Shift + 每跳按空格 = 滑铲跳连跳 |
-| `Ctrl` | 空中展开 / 收起滑翔翼 |
-| `右键` | 钩索：射出 → 卷收 → 摆过 90° 自动脱钩；再按一次主动取消 |
-| `Esc` / `P` | 暂停 / 返回游戏 |
+Key Action
+W A S D Move (also works in midair; used for steering while swinging)
+Space Jump / rope-kick upward / press once per jump when chaining jumps
+Shift (tap) Dash (three charges; the outer ring of the crosshair is the charge indicator)
+Shift (hold) Slide; hold Shift + press Space for each jump to chain slide-jumps
+Ctrl Deploy / retract glider in midair
+Right Mouse Button Grappling hook: fire → reel in → auto-detach after swinging past 90°; press again to cancel manually
+Esc / P Pause / resume game
 
-## 构建信息
+Build Information
 
-- 编辑器：Unity 6000.0.11f1（Unity 6 LTS 线）
-- 渲染管线：Universal Render Pipeline (URP)
-- 输入：Input System Package (New)
-- 目标帧率：120 FPS
-- 平台：Windows x64（DX11 / D3D12 运行时随包附带）
+· Editor: Unity 6000.0.11f1 (Unity 6 LTS line)
+· Rendering Pipeline: Universal Render Pipeline (URP)
+· Input: Input System Package (New)
+· Target Frame Rate: 120 FPS
+· Platform: Windows x64 (DX11 / D3D12 runtimes bundled with the build)
 
-## 目录说明
+Directory Contents
 
-- `SkylineRunner.exe` — 游戏主程序
-- `UnityPlayer.dll` / `UnityCrashHandler64.exe` — Unity 运行时与崩溃上报
-- `SkylineRunner_Data/` — 游戏资源、场景、程序集与配置
-- `D3D12/`、`MonoBleedingEdge/` — 运行时依赖
+· SkylineRunner.exe — main game executable
+· UnityPlayer.dll / UnityCrashHandler64.exe — Unity runtime and crash reporter
+· SkylineRunner_Data/ — game assets, scenes, assemblies, and configuration
+· D3D12/, MonoBleedingEdge/ — runtime dependencies
